@@ -29,12 +29,12 @@
     <assertj.version>3.27.7</assertj.version>
     <checkstyle.version>14.5.0</checkstyle.version>
 
-    <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
+    <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
     <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
     <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
-    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
   </properties>
 
   <dependencies>
